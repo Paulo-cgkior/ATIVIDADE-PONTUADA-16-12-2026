@@ -43,6 +43,6 @@ body {
     background-attachment: fixed;
 }
 
-.body-index {
-    background-image: url("../static/img/contato.png");
+.body-contato {
+    background-image: url("../static/img/contato.jpeg");
 }
