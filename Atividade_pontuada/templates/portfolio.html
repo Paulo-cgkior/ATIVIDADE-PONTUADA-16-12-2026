@@ -1,33 +1,57 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>asclepiosystem</title>
+    <meta name="description" content="Veja os projetos desenvolvidos pela Asclepio System.">
+    <title>Asclepio System | Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../static/portfolio.css">
 </head>
 <body class="body-portfolio">
-    <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/sobre">Sobre Nós</a>
-            <a href="/servicos">Serviços</a>
-            <a href="/portfolio">Nosso Portfolio</a>
-            <a href="/equipe">Nossa Equipe</a>
-            <a href="/contato">Contato</a>
-        </nav>
-    </header>
+    <nav aria-label="Navegação principal">
+        <a href="/" aria-label="Asclepio System - Página Inicial">
+            <img src="../static/img/logo.png" alt="Logo Asclepio System">
+        </a>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/sobre">Sobre Nós</a></li>
+            <li><a href="/servicos">Serviços</a></li>
+            <li><a href="/portfolio" class="active">Portfólio</a></li>
+            <li><a href="/equipe">Equipe</a></li>
+            <li><a href="/contato">Contato</a></li>
+        </ul>
+    </nav>
 
-    <div>
-        <h1>Nosso Portfolio</h1>
-        <img src="../static/img/logo.png" alt="Logo da empresa">
-        <p>NervAutomolísticas;</p>
-        <p>Robôs Medicinais;</p>
-        <p>PetShop Amor aos Animais.</p>
-    </div>
+    <main>
+        <h1>Nosso Portfólio</h1>
+        <p>Conheça alguns dos principais projetos e linhas de solução desenvolvidos pela Asclepio System, combinando engenharia de precisão e design funcional.</p>
+
+        <article>
+            <h2>NervAutomolísticas</h2>
+            <p>Desenvolvimento de sistemas dedicados à otimização, monitoramento e operação integrada em soluções NervAutomolísticas de alta exigência técnica.</p>
+        </article>
+
+        <article>
+            <h2>Robôs Medicinais</h2>
+            <p>Sistemas inteligentes de controle e automação voltados à robótica medicinal, projetados com rigor para oferecer precisão e confiabilidade em ambientes críticos.</p>
+        </article>
+
+        <article>
+            <h2>PetShop Amor aos Animais</h2>
+            <p>Website institucional e vitrine digital completa criada para o PetShop Amor aos Animais, valorizando a identidade da marca e facilitando o contato com tutores.</p>
+        </article>
+
+        <figure>
+            <img src="../static/img/logo.png" alt="Marca Asclepio System">
+            <figcaption>Asclepio System — Cada projeto é construído com foco em estabilidade, inovação e resultados duradouros.</figcaption>
+        </figure>
+    </main>
 
     <footer>
-        <P>&copy; {{ anoAtual }} - Todos os direitos reservados</P>
+        <p>&copy; {{ anoAtual }} Asclepio System — Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>

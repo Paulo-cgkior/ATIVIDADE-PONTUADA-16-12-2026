@@ -1,39 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>asclepiosystem</title>
+    <meta name="description" content="Conheça os serviços da Asclepio System: sistemas NervAutomolísticos, robôs medicinais e sites para Pet Shops.">
+    <title>Asclepio System | Serviços</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../static/servicos.css">
 </head>
-
 <body class="body-servicos">
+    <nav aria-label="Navegação principal">
+        <a href="/" aria-label="Asclepio System - Página Inicial">
+            <img src="../static/img/logo.png" alt="Logo Asclepio System">
+        </a>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/sobre">Sobre Nós</a></li>
+            <li><a href="/servicos" class="active">Serviços</a></li>
+            <li><a href="/portfolio">Portfólio</a></li>
+            <li><a href="/equipe">Equipe</a></li>
+            <li><a href="/contato">Contato</a></li>
+        </ul>
+    </nav>
 
-    <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/sobre">Sobre Nós</a>
-            <a href="/servicos">Serviços</a>
-            <a href="/portfolio">Nosso Portfolio</a>
-            <a href="/equipe">Nossa Equipe</a>
-            <a href="/contato">Contato</a>
-        </nav>
-    </header>
+    <main>
+        <h1>Nossos Serviços</h1>
+        <p>Desenvolvemos soluções tecnológicas sob medida com foco em desempenho, estabilidade e alto impacto prático para cada segmento atendido.</p>
 
+        <ul>
+            <li>
+                <h3>Sistemas NervAutomolísticos</h3>
+                <p>Arquitetura, integração e otimização de sistemas voltados a aplicações NervAutomolísticas, garantindo respostas precisas, confiabilidade e alta performance.</p>
+            </li>
+            <li>
+                <h3>Sistemas para Robôs Medicinais</h3>
+                <p>Desenvolvimento de software embarcado e controle inteligente para robótica aplicada à saúde, priorizando segurança, exatidão e suporte ao cuidado humano.</p>
+            </li>
+            <li>
+                <h3>Plataformas Web para Pet Shops</h3>
+                <p>Criação de sites modernos, responsivos e intuitivos para Pet Shops, pensados para destacar serviços, facilitar agendamentos e aproximar clientes da sua marca.</p>
+            </li>
+        </ul>
 
-    <div>
-        <h1>Bem-vindo ao nosso site!</h1>
-        <img src="../static/img/logo.png" alt="Logo da empresa">
-        <p>Fazemos sistemas para NervAutomolísticos;</p>
-        <p>Fazemos sistemas Robôs Medicinais;</p>
-        <p>Temos sites de PetShops.</p>
-    </div>
-
+        <section>
+            <h2>Pronto para iniciar seu projeto?</h2>
+            <p>Converse com a equipe da Asclepio System e descubra como podemos desenhar a solução ideal para a sua demanda.</p>
+            <a href="/contato" class="btn">Solicitar Atendimento</a>
+        </section>
+    </main>
 
     <footer>
-        <P>&copy; {{ anoAtual }} - Todos os direitos reservados</P>
+        <p>&copy; {{ anoAtual }} Asclepio System — Todos os direitos reservados.</p>
     </footer>
-
 </body>
-
 </html>

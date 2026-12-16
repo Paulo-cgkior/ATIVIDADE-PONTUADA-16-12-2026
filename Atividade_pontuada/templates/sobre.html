@@ -1,36 +1,52 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>asclepiosystem</title>
+    <meta name="description" content="Conheça a história, a missão e os valores da Asclepio System.">
+    <title>Asclepio System | Sobre Nós</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../static/sobre.css">
 </head>
-
 <body class="body-sobre">
-    <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/sobre">Sobre Nós</a>
-            <a href="/servicos">Serviços</a>
-            <a href="/portfolio">Nosso Portfolio</a>
-            <a href="/equipe">Nossa Equipe</a>
-            <a href="/contato">Contato</a>
-        </nav>
-    </header>
+    <nav aria-label="Navegação principal">
+        <a href="/" aria-label="Asclepio System - Página Inicial">
+            <img src="../static/img/logo.png" alt="Logo Asclepio System">
+        </a>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/sobre" class="active">Sobre Nós</a></li>
+            <li><a href="/servicos">Serviços</a></li>
+            <li><a href="/portfolio">Portfólio</a></li>
+            <li><a href="/equipe">Equipe</a></li>
+            <li><a href="/contato">Contato</a></li>
+        </ul>
+    </nav>
 
-    <div>
-        <h1>Bem-vindo ao nosso site!</h1>
-        <img src="../static/img/logo.png" alt="Logo da empresa">
-        <p>Somos uma empreza que preza pela otimização e funcionamento correto de tudo</p>
-        <p>Temos como objetivo sempre buscar o desenvolvimento da tecnologia para a humanidade</p>
-    </div>
+    <main>
+        <h1>Sobre Nós</h1>
+        <img src="../static/img/logo.png" alt="Logotipo da Asclepio System">
 
+        <section>
+            <h2>Quem Somos</h2>
+            <p>A Asclepio System é uma empresa de tecnologia que preza pela otimização contínua e pelo funcionamento correto e confiável de cada sistema que desenvolve. Unimos rigor técnico e criatividade para entregar soluções robustas em diferentes frentes tecnológicas.</p>
+            <blockquote>
+                "Nosso propósito é impulsionar o desenvolvimento da tecnologia a serviço da humanidade."
+            </blockquote>
+        </section>
+
+        <article>
+            <h2>Missão, Visão e Valores</h2>
+            <p><strong>Missão:</strong> Projetar e otimizar sistemas inteligentes — da automação e robótica medicinal a plataformas digitais — que elevem a qualidade de vida e a eficiência operacional de pessoas e empresas.</p>
+            <p><strong>Visão:</strong> Consolidar-se como referência em inovação tecnológica confiável, unindo excelência em engenharia a impacto humano positivo.</p>
+            <p><strong>Valores:</strong> Precisão técnica, melhoria contínua, ética profissional, transparência e compromisso com resultados reais.</p>
+        </article>
+    </main>
 
     <footer>
-        <P>&copy; {{ anoAtual }} - Todos os direitos reservados</P>
+        <p>&copy; {{ anoAtual }} Asclepio System — Todos os direitos reservados.</p>
     </footer>
-
 </body>
-
 </html>

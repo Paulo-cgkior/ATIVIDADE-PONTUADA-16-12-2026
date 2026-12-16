@@ -1,32 +1,53 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>asclepiosystem</title>
+    <meta name="description" content="Conheça a liderança e os profissionais da Asclepio System.">
+    <title>Asclepio System | Nossa Equipe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../static/equipe.css">
 </head>
 <body class="body-equipe">
-    <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/sobre">Sobre Nós</a>
-            <a href="/servicos">Serviços</a>
-            <a href="/portfolio">Nosso Portfolio</a>
-            <a href="/equipe">Nossa Equipe</a>
-            <a href="/contato">Contato</a>
-        </nav>
-    </header>
+    <nav aria-label="Navegação principal">
+        <a href="/" aria-label="Asclepio System - Página Inicial">
+            <img src="../static/img/logo.png" alt="Logo Asclepio System">
+        </a>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/sobre">Sobre Nós</a></li>
+            <li><a href="/servicos">Serviços</a></li>
+            <li><a href="/portfolio">Portfólio</a></li>
+            <li><a href="/equipe" class="active">Equipe</a></li>
+            <li><a href="/contato">Contato</a></li>
+        </ul>
+    </nav>
 
-    <div>
+    <main>
         <h1>Nossa Equipe</h1>
-        <img src="../static/img/logo.png" alt="Logo da empresa">
-        <p>João Lucas Barreto de Cerqueira (Diretor Geral);</p>
-        <p>Paulo Guilherme Moreira Santos (Auxiliar do Diretor Geral).</p>
-    </div>
+        <p>Conheça os profissionais que lideram a Asclepio System e conduzem cada projeto com dedicação, visão estratégica e excelência técnica.</p>
+
+        <article>
+            <!-- Quando tiver a foto, basta descomentar a linha abaixo e apontar para o arquivo correto: -->
+            <!-- <img src="../static/img/joao-lucas.jpg" alt="Foto de João Lucas Barreto de Cerqueira"> -->
+            <h2>João Lucas Barreto de Cerqueira</h2>
+            <h3>Diretor Geral</h3>
+            <p>Responsável pela direção estratégica, visão tecnológica e supervisão geral dos projetos da Asclepio System, garantindo o padrão de qualidade e inovação da empresa.</p>
+        </article>
+
+        <article>
+            <!-- Quando tiver a foto, basta descomentar a linha abaixo e apontar para o arquivo correto: -->
+            <!-- <img src="../static/img/paulo-guilherme.jpg" alt="Foto de Paulo Guilherme Moreira Santos"> -->
+            <h2>Paulo Guilherme Moreira Santos</h2>
+            <h3>Auxiliar do Diretor Geral</h3>
+            <p>Atua diretamente no apoio à gestão executiva, coordenação operacional e acompanhamento das iniciativas estratégicas e entregas junto aos clientes.</p>
+        </article>
+    </main>
 
     <footer>
-        <P>&copy; {{ anoAtual }} - Todos os direitos reservados</P>
+        <p>&copy; {{ anoAtual }} Asclepio System — Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>

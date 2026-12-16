@@ -1,35 +1,52 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>asclepiosystem</title>
+    <meta name="description" content="Asclepio System — Tecnologia avançada, otimização de sistemas, robótica medicinal e soluções digitais.">
+    <title>Asclepio System | Início</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../static/index.css">
 </head>
-
 <body class="body-index">
-    <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/sobre">Sobre Nós</a>
-            <a href="/servicos">Serviços</a>
-            <a href="/portfolio">Nosso Portfolio</a>
-            <a href="/equipe">Nossa Equipe</a>
-            <a href="/contato">Contato</a>
-        </nav>
-    </header>
+    <nav aria-label="Navegação principal">
+        <a href="/" aria-label="Asclepio System - Página Inicial">
+            <img src="../static/img/logo.png" alt="Logo Asclepio System">
+        </a>
+        <ul>
+            <li><a href="/" class="active">Home</a></li>
+            <li><a href="/sobre">Sobre Nós</a></li>
+            <li><a href="/servicos">Serviços</a></li>
+            <li><a href="/portfolio">Portfólio</a></li>
+            <li><a href="/equipe">Equipe</a></li>
+            <li><a href="/contato">Contato</a></li>
+        </ul>
+    </nav>
 
+    <main>
+        <header>
+            <h1>Asclepio System</h1>
+            <p>Inovação, precisão e tecnologia desenvolvidas para transformar ideias em sistemas confiáveis para a humanidade.</p>
+            <img src="../static/img/logo.png" alt="Logotipo da Asclepio System">
+            <p>
+                <a href="/servicos" class="btn">Conheça Nossos Serviços</a>
+                <a href="/contato" class="btn">Fale Conosco</a>
+            </p>
+        </header>
 
-    <div>
-        <h1>Bem-vindo ao nosso site!</h1>
-        <img src="../static/img/logo.png" alt="Logo da empresa">
-    </div>
-
+        <section>
+            <h2>Engenharia e Otimização de Alto Desempenho</h2>
+            <p>Atuamos no desenvolvimento de sistemas NervAutomolísticos, soluções para robôs medicinais e plataformas web sob medida — sempre com foco em eficiência, segurança e funcionamento impecável.</p>
+            <p>
+                <a href="/portfolio" class="btn">Explorar Portfólio</a>
+            </p>
+        </section>
+    </main>
 
     <footer>
-        <P>&copy; {{ anoAtual }} - Todos os direitos reservados</P>
+        <p>&copy; {{ anoAtual }} Asclepio System — Todos os direitos reservados.</p>
     </footer>
-
 </body>
-
 </html>

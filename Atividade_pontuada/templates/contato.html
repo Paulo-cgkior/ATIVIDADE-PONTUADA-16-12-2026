@@ -1,34 +1,70 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>asclepiosystem</title>
+    <meta name="description" content="Entre em contato com a Asclepio System por WhatsApp, e-mail, redes sociais ou formulário.">
+    <title>Asclepio System | Contato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../static/contato.css">
 </head>
 <body class="body-contato">
-    <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/sobre">Sobre Nós</a>
-            <a href="/servicos">Serviços</a>
-            <a href="/portfolio">Nosso Portfolio</a>
-            <a href="/equipe">Nossa Equipe</a>
-            <a href="/contato">Contato</a>
-        </nav>
-    </header>
+    <nav aria-label="Navegação principal">
+        <a href="/" aria-label="Asclepio System - Página Inicial">
+            <img src="../static/img/logo.png" alt="Logo Asclepio System">
+        </a>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/sobre">Sobre Nós</a></li>
+            <li><a href="/servicos">Serviços</a></li>
+            <li><a href="/portfolio">Portfólio</a></li>
+            <li><a href="/equipe">Equipe</a></li>
+            <li><a href="/contato" class="active">Contato</a></li>
+        </ul>
+    </nav>
 
-    <div>
+    <main>
         <h1>Contato</h1>
-        <img src="../static/img/logo.png" alt="Logo da empresa">
-        <p>Wss: (71) 99248-1267;</p>
-        <p>Email: joao.l.cerqueira@estudante.senai.com.br;</p>
-        <p>X: @asclepiosystem;</p>
-        <p>Instagram: @asclepiosystemoficial.</p>
-    </div>
+        <p>Tem um projeto em mente ou deseja saber mais sobre nossas soluções? Fale diretamente com a Asclepio System pelos nossos canais oficiais ou envie uma mensagem abaixo.</p>
+
+        <section>
+            <h2>Canais Oficiais</h2>
+            <address>
+                <p><strong>WhatsApp:</strong> <a href="https://wa.me/5571992481267" target="_blank" rel="noopener noreferrer">(71) 99248-1267</a></p>
+                <p><strong>E-mail:</strong> <a href="mailto:joao.l.cerqueira@estudante.senai.com.br">joao.l.cerqueira@estudante.senai.com.br</a></p>
+                <p><strong>X (Twitter):</strong> <a href="https://x.com/asclepiosystem" target="_blank" rel="noopener noreferrer">@asclepiosystem</a></p>
+                <p><strong>Instagram:</strong> <a href="https://instagram.com/asclepiosystemoficial" target="_blank" rel="noopener noreferrer">@asclepiosystemoficial</a></p>
+            </address>
+        </section>
+
+        <form action="/contato" method="post">
+            <h2>Envie uma Mensagem</h2>
+
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@empresa.com.br" required>
+
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+                <option value="nervautomolisticos">Sistemas NervAutomolísticos</option>
+                <option value="robos-medicinais">Sistemas para Robôs Medicinais</option>
+                <option value="petshop">Site para Pet Shop</option>
+                <option value="outro">Outros Assuntos</option>
+            </select>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Conte-nos sobre o seu projeto ou dúvida..." required></textarea>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </main>
 
     <footer>
-        <P>&copy; {{ anoAtual }} - Todos os direitos reservados</P>
+        <p>&copy; {{ anoAtual }} Asclepio System — Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>
